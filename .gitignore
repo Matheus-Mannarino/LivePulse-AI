@@ -1,0 +1,39 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados reais do YouTube
+data/raw/
+
+# Dados processados
+data/processed/*
+!data/processed/classified_messages.csv
+
+# Resultados experimentais
+results/*
+!results/metrics.csv
+!results/comparison.csv
+!results/confusion_gemini.csv
+!results/confusion_baseline.csv
+!results/report_gemini.csv
+!results/report_baseline.csv
+!results/errors_ai.csv
+
+# Evidências locais
+prints/
+
+# IDE
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml

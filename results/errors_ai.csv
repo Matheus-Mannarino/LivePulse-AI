@@ -1,0 +1,4 @@
+﻿message_id,message,expected_category,predicted_category,sentiment,baseline_category,correct_ai,correct_baseline
+TEST101,kkkkkkkkkk,outros,reacao_partida,positivo,outros,False,True
+TEST108,A narração tá entregando spoiler do lance,sincronizacao,feedback_transmissao,negativo,feedback_transmissao,False,False
+TEST164,🔥🔥🔥,outros,reacao_partida,positivo,outros,False,True

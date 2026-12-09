@@ -1,0 +1,9 @@
+,problema_audio,problema_video,travamento,sincronizacao,feedback_transmissao,reacao_partida,oportunidade_conteudo,outros
+problema_audio,25,0,0,0,0,0,0,0
+problema_video,0,25,0,0,0,0,0,0
+travamento,0,0,25,0,0,0,0,0
+sincronizacao,0,0,0,24,1,0,0,0
+feedback_transmissao,0,0,0,0,25,0,0,0
+reacao_partida,0,0,0,0,0,25,0,0
+oportunidade_conteudo,0,0,0,0,0,0,25,0
+outros,0,0,0,0,0,2,0,23

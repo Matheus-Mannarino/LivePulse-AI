@@ -1,0 +1,201 @@
+﻿message_id,message,expected_category,predicted_category,sentiment,baseline_category,correct_ai,correct_baseline
+TEST001,Faz uma montagem com as reações da torcida,oportunidade_conteudo,oportunidade_conteudo,neutro,reacao_partida,True,False
+TEST002,O áudio tá todo chiado aqui,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST003,A resolução parece 144p mesmo no máximo,problema_video,problema_video,negativo,problema_video,True,True
+TEST004,A live tá presa no mesmo frame desde o escanteio,travamento,travamento,negativo,outros,True,False
+TEST005,A transmissão tá caindo e voltando a cada minuto,travamento,travamento,negativo,feedback_transmissao,True,False
+TEST006,A tela tá piscando branco sem parar,problema_video,problema_video,negativo,outros,True,False
+TEST007,A transmissão de hoje tá muito mais organizada,feedback_transmissao,feedback_transmissao,positivo,feedback_transmissao,True,True
+TEST008,O som tá picotando demais,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST009,vídeo roda liso mas cadê o som,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST010,O time tá mudo em campo sem comunicação,reacao_partida,reacao_partida,negativo,problema_audio,True,False
+TEST011,O comentarista travou na hora de explicar a regra kkk,feedback_transmissao,feedback_transmissao,negativo,travamento,True,False
+TEST012,Que cobertura boa da chegada dos times,feedback_transmissao,feedback_transmissao,positivo,feedback_transmissao,True,True
+TEST013,Queria um vídeo explicando esse esquema tático,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST014,Internet normal aqui mas a live fica emperrando,travamento,travamento,negativo,travamento,True,True
+TEST015,Volta a narração pfv,problema_audio,problema_audio,negativo,feedback_transmissao,True,False
+TEST016,Não consigo entender nada com esse ruído,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST017,A escolha das câmeras tá excelente,feedback_transmissao,feedback_transmissao,positivo,outros,True,False
+TEST018,Que imagem linda da torcida comemorando o gol,reacao_partida,reacao_partida,positivo,problema_video,True,False
+TEST019,Não aguento essa piada repetida dos comentaristas,feedback_transmissao,feedback_transmissao,negativo,feedback_transmissao,True,True
+TEST020,Publiquem esse trecho da coletiva depois da live,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST021,Que análise preguiçosa desse impedimento,feedback_transmissao,feedback_transmissao,negativo,feedback_transmissao,True,True
+TEST022,Tem uns estalos toda vez que o narrador fala,problema_audio,problema_audio,negativo,feedback_transmissao,True,False
+TEST023,Faz um react dos comentaristas a esse golaço,oportunidade_conteudo,oportunidade_conteudo,neutro,feedback_transmissao,True,False
+TEST024,A live congelou na imagem do goleiro,travamento,travamento,negativo,travamento,True,True
+TEST025,A imagem tá com um tom roxo estranho,problema_video,problema_video,negativo,problema_video,True,True
+TEST026,A voz da comentarista tá fora de sincronia com a boca,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST027,Só eu que não tô ouvindo nada?,problema_audio,problema_audio,negativo,outros,True,False
+TEST028,A abertura dessa transmissão ficou bonita demais,feedback_transmissao,feedback_transmissao,positivo,feedback_transmissao,True,True
+TEST029,O jeito que explicaram o VAR ajudou bastante,feedback_transmissao,feedback_transmissao,positivo,outros,True,False
+TEST030,Parece que tá passando foto em vez de vídeo de tanto que congela,travamento,travamento,negativo,outros,True,False
+TEST031,O placar desse layout é bem confuso,feedback_transmissao,feedback_transmissao,negativo,outros,True,False
+TEST032,Tá tudo verde na tela de vcs tb?,problema_video,problema_video,negativo,outros,True,False
+TEST033,Isso aí não é impedimento nunca,reacao_partida,reacao_partida,negativo,reacao_partida,True,True
+TEST034,O lateral congelou quando viu o drible,reacao_partida,reacao_partida,neutro,travamento,True,False
+TEST035,Aqui sumiu a voz do narrador,problema_audio,problema_audio,negativo,feedback_transmissao,True,False
+TEST036,Tô sem fone de ouvido hoje,outros,outros,neutro,outros,True,True
+TEST037,Pega essa comemoração pra postar nas redes,oportunidade_conteudo,oportunidade_conteudo,neutro,outros,True,False
+TEST038,"Só vejo metade do campo, o resto tá preto",problema_video,problema_video,negativo,outros,True,False
+TEST039,A equipe de hoje é minha favorita,feedback_transmissao,feedback_transmissao,positivo,outros,True,False
+TEST040,O som do campo desapareceu,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST041,Achei ruim cortar para a torcida durante a jogada,feedback_transmissao,feedback_transmissao,negativo,reacao_partida,True,False
+TEST042,A transmissão dá umas engasgadas direto,travamento,travamento,negativo,travamento,True,True
+TEST043,Meu vídeo parou mas o chat segue normal,travamento,travamento,negativo,travamento,True,True
+TEST044,Cheguei atrasado porque tava no ônibus,outros,outros,neutro,sincronizacao,True,False
+TEST045,O replay começa e ainda tô ouvindo a jogada ao vivo,sincronizacao,sincronizacao,negativo,outros,True,False
+TEST046,Façam um tutorial de como funciona essa regra,oportunidade_conteudo,oportunidade_conteudo,neutro,outros,True,False
+TEST047,A boca do repórter mexe depois que escuto a voz,sincronizacao,sincronizacao,negativo,feedback_transmissao,True,False
+TEST048,Ouvi o gol antes de ver a bola entrar,sincronizacao,sincronizacao,negativo,reacao_partida,True,False
+TEST049,Imagem perfeita e silêncio absoluto kkk,problema_audio,problema_audio,negativo,problema_video,True,False
+TEST050,Alguém de Niterói no chat?,outros,outros,neutro,outros,True,True
+TEST051,O narrador tá uns segundos na frente da imagem,sincronizacao,sincronizacao,negativo,problema_video,True,False
+TEST052,Aqui fica carregando a cada dez segundos,travamento,travamento,negativo,travamento,True,True
+TEST053,O narrador tá parecendo um robô com esse som distorcido,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST054,Som da bola vem dois segundos depois do chute,sincronizacao,sincronizacao,negativo,problema_audio,True,False
+TEST055,Que horas são aí na cidade de vocês?,outros,outros,neutro,outros,True,True
+TEST056,Ouvi o apito e o juiz nem tinha apitado na tela ainda,sincronizacao,sincronizacao,negativo,reacao_partida,True,False
+TEST057,Manda os melhores dribles num reels,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST058,Seria legal um quadro só sobre futebol feminino,oportunidade_conteudo,oportunidade_conteudo,positivo,outros,True,False
+TEST059,Alguém aí joga xadrez?,outros,outros,neutro,outros,True,True
+TEST060,A voz da repórter tá quase inaudível,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST061,Tô vendo o lance e só depois vem o barulho do chute,sincronizacao,sincronizacao,negativo,reacao_partida,True,False
+TEST062,O volume de informação tática tá excelente,feedback_transmissao,feedback_transmissao,positivo,problema_audio,True,False
+TEST063,Transforma essa resenha do intervalo em corte,oportunidade_conteudo,oportunidade_conteudo,neutro,outros,True,False
+TEST064,A imagem mostra o banco e o áudio ainda tá na entrevista anterior,sincronizacao,sincronizacao,negativo,problema_audio,True,False
+TEST065,Esse papo sobre a base merece um conteúdo próprio,oportunidade_conteudo,oportunidade_conteudo,positivo,outros,True,False
+TEST066,Postem essa entrevista inteira depois,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST067,Tá rodando dois segundos e parando cinco,travamento,travamento,negativo,outros,True,False
+TEST068,Que frieza na cobrança de pênalti,reacao_partida,reacao_partida,positivo,reacao_partida,True,True
+TEST069,A câmera lenta desse replay foi perfeita,feedback_transmissao,feedback_transmissao,positivo,outros,True,False
+TEST070,Queria uma análise mais longa das substituições em outro vídeo,oportunidade_conteudo,oportunidade_conteudo,neutro,feedback_transmissao,True,False
+TEST071,No celular a reprodução tá pausando sozinha,travamento,travamento,negativo,outros,True,False
+TEST072,O narrador gritou gol e o atacante nem chutou na imagem,sincronizacao,sincronizacao,negativo,problema_video,True,False
+TEST073,Só eu que tô tendo que atualizar a página toda hora?,travamento,travamento,negativo,outros,True,False
+TEST074,Esse árbitro não ouviu nada do bandeira,reacao_partida,reacao_partida,negativo,reacao_partida,True,True
+TEST075,"O vídeo saiu esticado, os jogadores tão achatados",problema_video,problema_video,negativo,outros,True,False
+TEST076,Carrega carrega e não anda,travamento,travamento,negativo,outros,True,False
+TEST077,Tá estourando o microfone de alguém,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST078,O técnico tem que mudar o esquema agora,reacao_partida,reacao_partida,neutro,outros,True,False
+TEST079,O vídeo tá todo granulado aqui,problema_video,problema_video,negativo,problema_video,True,True
+TEST080,A torcida gritou antes da imagem mostrar o gol,sincronizacao,sincronizacao,negativo,problema_video,True,False
+TEST081,O goleiro travou na hora do chute kkk,reacao_partida,reacao_partida,neutro,travamento,True,False
+TEST082,A zaga tá toda fora de sincronia,reacao_partida,reacao_partida,negativo,sincronizacao,True,False
+TEST083,O áudio tá acompanhando outro momento do jogo,sincronizacao,sincronizacao,negativo,problema_audio,True,False
+TEST084,Não gostei desse enquadramento da câmera,feedback_transmissao,feedback_transmissao,negativo,outros,True,False
+TEST085,Que passe nojento de bom,reacao_partida,reacao_partida,positivo,outros,True,False
+TEST086,"Minha internet é de fibra, troquei semana passada",outros,outros,neutro,outros,True,True
+TEST087,VAMOOO QUE GOLAÇO,reacao_partida,reacao_partida,positivo,reacao_partida,True,True
+TEST088,Dá pra fazer um compilado das defesas dela?,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST089,"O microfone desse narrador é bom, dá pra ouvir tudo",feedback_transmissao,feedback_transmissao,positivo,problema_audio,True,False
+TEST090,Aumentem o áudio da cabine aí,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST091,A narração de hoje tá uma resenha kkk,feedback_transmissao,feedback_transmissao,positivo,feedback_transmissao,True,True
+TEST092,Só aparece uma tela preta mas o som continua,problema_video,problema_video,negativo,problema_audio,True,False
+TEST093,Meu aniversário é amanhã galera,outros,outros,neutro,outros,True,True
+TEST094,Imagem toda pixelada desde o início,problema_video,problema_video,negativo,problema_video,True,True
+TEST095,Esse jogador tá com atraso na tomada de decisão,reacao_partida,reacao_partida,negativo,sincronizacao,True,False
+TEST096,Áudio e imagem não tão batendo aqui,sincronizacao,sincronizacao,negativo,problema_audio,True,False
+TEST097,A live ficou muda quando voltou do comercial,problema_audio,problema_audio,negativo,outros,True,False
+TEST098,O vídeo ficou sem cor do nada,problema_video,problema_video,negativo,outros,True,False
+TEST099,O volume caiu do nada depois do intervalo,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST100,A imagem tá cortada no canto direito,problema_video,problema_video,negativo,problema_video,True,True
+TEST101,kkkkkkkkkk,outros,reacao_partida,positivo,outros,False,True
+TEST102,O chute saiu todo torto meu deus,reacao_partida,reacao_partida,negativo,reacao_partida,True,True
+TEST103,Hoje tô vendo pelo notebook,outros,outros,neutro,outros,True,True
+TEST104,Queria ver um resumo desse campeonato quando acabar,oportunidade_conteudo,oportunidade_conteudo,neutro,outros,True,False
+TEST105,Arrumem o delay entre a imagem e a narração,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST106,Tem uns três segundos de diferença entre áudio e vídeo,sincronizacao,sincronizacao,negativo,problema_audio,True,False
+TEST107,Alguém sabe se amanhã é feriado?,outros,outros,neutro,outros,True,True
+TEST108,A narração tá entregando spoiler do lance,sincronizacao,feedback_transmissao,negativo,feedback_transmissao,False,False
+TEST109,O meio de campo tá sem conexão nenhuma hoje,reacao_partida,reacao_partida,negativo,outros,True,False
+TEST110,A câmera principal tá toda desfocada,problema_video,problema_video,negativo,problema_video,True,True
+TEST111,Façam um vídeo sobre a história dessa seleção,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST112,Tive que dar F5 três vezes porque a transmissão não roda,travamento,travamento,negativo,feedback_transmissao,True,False
+TEST113,Bora buscar o empate ainda dá,reacao_partida,reacao_partida,positivo,outros,True,False
+TEST114,Isso tem que virar short kkk,oportunidade_conteudo,oportunidade_conteudo,positivo,oportunidade_conteudo,True,True
+TEST115,Mostrem os melhores momentos no fim do jogo,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST116,O apito que escuto não coincide com o da tela,sincronizacao,sincronizacao,negativo,outros,True,False
+TEST117,O microfone que uso no trabalho é USB,outros,outros,neutro,problema_audio,True,False
+TEST118,Tá saindo duas vozes iguais ao mesmo tempo tipo eco,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST119,Alguém mais com buffering infinito?,travamento,travamento,negativo,travamento,True,True
+TEST120,Essas propagandas no meio do pré-jogo são chatas,feedback_transmissao,feedback_transmissao,negativo,outros,True,False
+TEST121,Quero um episódio de podcast com essa comentarista,oportunidade_conteudo,oportunidade_conteudo,positivo,oportunidade_conteudo,True,True
+TEST122,Craque demais esse camisa dez,reacao_partida,reacao_partida,positivo,outros,True,False
+TEST123,A imagem avança em blocos e para de novo,travamento,travamento,negativo,problema_video,True,False
+TEST124,A tela tá de cabeça pra baixo ou é impressão minha?,problema_video,problema_video,negativo,outros,True,False
+TEST125,"Áudio mono aqui, lado direito zerado",problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST126,A torcida calou depois desse gol,reacao_partida,reacao_partida,neutro,reacao_partida,True,True
+TEST127,A entrevista tá com a voz vindo antes dos lábios mexerem,sincronizacao,sincronizacao,negativo,outros,True,False
+TEST128,Tem um zumbido por cima da narração,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST129,A transmissão tá com a imagem duplicada,problema_video,problema_video,negativo,problema_video,True,True
+TEST130,O som do estádio tá adiantado comparado ao lance,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST131,Salve chat cheguei agora,outros,outros,neutro,outros,True,True
+TEST132,Vou buscar um café já volto,outros,outros,neutro,outros,True,True
+TEST133,Pênalti mal batido demais,reacao_partida,reacao_partida,negativo,reacao_partida,True,True
+TEST134,A live reinicia do nada e fica carregando,travamento,travamento,negativo,travamento,True,True
+TEST135,Essa defesa foi absurda,reacao_partida,reacao_partida,positivo,reacao_partida,True,True
+TEST136,O placar ficou ilegível de tão borrado,problema_video,problema_video,negativo,outros,True,False
+TEST137,Tem umas listras atravessando a tela,problema_video,problema_video,negativo,outros,True,False
+TEST138,Essa comentarista explica muito bem,feedback_transmissao,feedback_transmissao,positivo,feedback_transmissao,True,True
+TEST139,Valeu pelo salve galera,outros,outros,positivo,outros,True,True
+TEST140,A música da abertura tá abafando toda a fala,problema_audio,problema_audio,negativo,outros,True,False
+TEST141,Sincronia da live foi pro espaço depois do intervalo,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST142,O goleiro salvou de novo inacreditável,reacao_partida,reacao_partida,positivo,reacao_partida,True,True
+TEST143,Juizão marcou falta onde não teve nada,reacao_partida,reacao_partida,negativo,outros,True,False
+TEST144,"Tá parecendo dublagem ruim, voz fora do movimento",sincronizacao,sincronizacao,negativo,outros,True,False
+TEST145,Hoje tá um calor absurdo aqui,outros,outros,neutro,outros,True,True
+TEST146,O canto da tela ficou todo riscado,problema_video,problema_video,negativo,outros,True,False
+TEST147,Do nada ficou tudo embaçado,problema_video,problema_video,negativo,problema_video,True,True
+TEST148,O atacante tá sem voz depois de tanto gritar com o juiz,reacao_partida,reacao_partida,neutro,problema_audio,True,False
+TEST149,Som da torcida tá normal mas a cabine ficou muda,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST150,Tem um retângulo preto cobrindo a imagem,problema_video,problema_video,negativo,problema_video,True,True
+TEST151,Vou jantar aqui rapidinho,outros,outros,neutro,outros,True,True
+TEST152,O mic morreu ou é meu celular?,problema_audio,problema_audio,negativo,outros,True,False
+TEST153,Tá dando eco na fala da comentarista,problema_audio,problema_audio,negativo,problema_audio,True,True
+TEST154,O som chega atrasado em relação ao vídeo,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST155,A imagem tá ok mas a narração chega com atraso,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST156,A bolinha de carregar não sai da tela,travamento,travamento,negativo,outros,True,False
+TEST157,A imagem tá cheia de quadradinho,problema_video,problema_video,negativo,problema_video,True,True
+TEST158,A qualidade da imagem caiu muito aqui,problema_video,problema_video,negativo,problema_video,True,True
+TEST159,Faz um corte desse lance por favor,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST160,Podia ter um quadro semanal analisando os gols,oportunidade_conteudo,oportunidade_conteudo,neutro,outros,True,False
+TEST161,Que virada histórica vai ser,reacao_partida,reacao_partida,positivo,outros,True,False
+TEST162,O narrador parece torcer só pra um lado,feedback_transmissao,feedback_transmissao,negativo,feedback_transmissao,True,True
+TEST163,Esses artefatos coloridos tão impossíveis,problema_video,problema_video,negativo,outros,True,False
+TEST164,🔥🔥🔥,outros,reacao_partida,positivo,outros,False,True
+TEST165,A qualidade da imagem tá linda,feedback_transmissao,feedback_transmissao,positivo,problema_video,True,False
+TEST166,Primeira vez por aqui,outros,outros,neutro,outros,True,True
+TEST167,A reprodução tá aos soluços kkk,travamento,travamento,negativo,outros,True,False
+TEST168,A análise do intervalo foi bem superficial,feedback_transmissao,feedback_transmissao,negativo,feedback_transmissao,True,True
+TEST169,O player não consegue continuar nem em resolução baixa,travamento,travamento,negativo,problema_video,True,False
+TEST170,A repórter mandou muito bem na pergunta,feedback_transmissao,feedback_transmissao,positivo,feedback_transmissao,True,True
+TEST171,"O narrador grita demais, não curto",feedback_transmissao,feedback_transmissao,negativo,feedback_transmissao,True,True
+TEST172,O ataque tá travado pela marcação,reacao_partida,reacao_partida,neutro,travamento,True,False
+TEST173,Postem os números da partida em um vídeo pós-jogo,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST174,Qual é o nome dessa música da vinheta?,outros,outros,neutro,outros,True,True
+TEST175,Escuto o estádio mas não escuto quem tá falando,problema_audio,problema_audio,negativo,outros,True,False
+TEST176,Posta o áudio dessa narração épica num vídeo separado,oportunidade_conteudo,oportunidade_conteudo,positivo,problema_audio,True,False
+TEST177,Gosto quando mostram o banco nas substituições,feedback_transmissao,feedback_transmissao,positivo,outros,True,False
+TEST178,A imagem tá ficando escura e clara toda hora,problema_video,problema_video,negativo,problema_video,True,True
+TEST179,O vídeo ficou parado na cara do técnico,travamento,travamento,negativo,outros,True,False
+TEST180,O sinal de vídeo sumiu e ainda ouço a torcida,problema_video,problema_video,negativo,reacao_partida,True,False
+TEST181,Fica pulando trechos depois de cada congelada,travamento,travamento,negativo,travamento,True,True
+TEST182,Voltou e parou de novo pqp,travamento,travamento,negativo,travamento,True,True
+TEST183,Tô assistindo com meu irmão,outros,outros,neutro,outros,True,True
+TEST184,O feed de vídeo tá sem nitidez nenhuma,problema_video,problema_video,negativo,problema_video,True,True
+TEST185,"Tá impossível assistir, toda hora interrompe pra carregar",travamento,travamento,negativo,travamento,True,True
+TEST186,As vozes tão saindo só de um lado do fone,problema_audio,problema_audio,negativo,outros,True,False
+TEST187,Boa tarde pessoal,outros,outros,positivo,outros,True,True
+TEST188,O vídeo tá adiantado em relação ao som,sincronizacao,sincronizacao,negativo,sincronizacao,True,True
+TEST189,Quero ver esse gol de todos os ângulos depois,oportunidade_conteudo,oportunidade_conteudo,neutro,reacao_partida,True,False
+TEST190,Cadê um documentário dos bastidores desse jogo?,oportunidade_conteudo,oportunidade_conteudo,neutro,oportunidade_conteudo,True,True
+TEST191,Podiam fazer uma entrevista com a goleira depois,oportunidade_conteudo,oportunidade_conteudo,neutro,outros,True,False
+TEST192,O player congelou quando começou o segundo tempo,travamento,travamento,negativo,travamento,True,True
+TEST193,Quem tá no chat desde cedo?,outros,outros,neutro,outros,True,True
+TEST194,Acabou o gás desse time no segundo tempo,reacao_partida,reacao_partida,negativo,reacao_partida,True,True
+TEST195,"O áudio tá ótimo hoje, parabéns equipe",feedback_transmissao,feedback_transmissao,positivo,problema_audio,True,False
+TEST196,Vejo a repórter terminar de falar e a voz continua atrasada,sincronizacao,sincronizacao,negativo,feedback_transmissao,True,False
+TEST197,Boa noite pra quem tá chegando,outros,outros,positivo,outros,True,True
+TEST198,Meu celular tá sem bateria quase,outros,outros,negativo,outros,True,True
+TEST199,Bom domingo pra geral,outros,outros,positivo,outros,True,True
+TEST200,A barra do vídeo parou de andar,travamento,travamento,negativo,travamento,True,True
