@@ -9,6 +9,7 @@ import pandas as pd
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+from google.genai import errors
 from pydantic import BaseModel, TypeAdapter
 
 
@@ -54,7 +55,7 @@ def carregar_prompt():
     return arquivo.read_text(encoding="utf-8")
 
 
-def classificar_lote(mensagens):
+def _classificar_lote(mensagens):
     prompt = carregar_prompt()
 
     entrada = mensagens[
@@ -102,6 +103,26 @@ def classificar_lote(mensagens):
 
     return resultados, duracao
 
+def classificar_lote(mensagens, max_tentativas=4):
+    for tentativa in range(max_tentativas):
+        try:
+            return _classificar_lote(mensagens)
+
+        except errors.APIError as erro:
+            if erro.code != 503:
+                raise
+
+            if tentativa == max_tentativas - 1:
+                raise
+
+            espera = 5 * (2 ** tentativa)
+
+            print(
+                f"Gemini temporariamente indisponível. "
+                f"Nova tentativa em {espera}s..."
+            )
+
+            time.sleep(espera)
 
 def classificar_base():
     arquivo = ROOT / "data/synthetic/classification_test.csv"
