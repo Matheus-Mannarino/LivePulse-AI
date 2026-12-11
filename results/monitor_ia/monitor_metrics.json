@@ -1,0 +1,17 @@
+{
+  "mode": "ia",
+  "input_source": "classificacoes_da_ia",
+  "messages": 2000,
+  "min_reports": 10,
+  "min_share": 0.1,
+  "planned_incidents": 4,
+  "detected_incidents": 4,
+  "missed_incidents": 0,
+  "alerts_generated": 4,
+  "unmatched_alerts": 0,
+  "mean_detection_delay_seconds": 60.0,
+  "false_positive_windows": 0,
+  "false_negative_windows": 0,
+  "true_positive_windows": 9,
+  "true_negative_windows": 111
+}

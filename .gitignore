@@ -37,3 +37,15 @@ prints/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Classificações da transmissão sintética
+!data/processed/broadcast_classified.csv
+
+# Resultados do monitoramento
+!results/monitor_controlado/
+!results/monitor_controlado/*.csv
+!results/monitor_controlado/*.json
+
+!results/monitor_ia/
+!results/monitor_ia/*.csv
+!results/monitor_ia/*.json

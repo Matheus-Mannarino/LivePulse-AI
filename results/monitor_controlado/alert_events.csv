@@ -1,0 +1,14 @@
+﻿alert_id,category,event,event_at,technical_reports,report_share
+ALT001,problema_audio,abertura,2027-06-24 18:13:00+00:00,20,0.3333333333333333
+ALT001,problema_audio,manutencao,2027-06-24 18:14:00+00:00,20,0.3333333333333333
+ALT001,problema_audio,manutencao,2027-06-24 18:15:00+00:00,20,0.3333333333333333
+ALT001,problema_audio,encerramento,2027-06-24 18:16:00+00:00,0,0.0
+ALT002,problema_video,abertura,2027-06-24 18:18:00+00:00,16,0.26666666666666666
+ALT002,problema_video,manutencao,2027-06-24 18:19:00+00:00,16,0.26666666666666666
+ALT002,problema_video,encerramento,2027-06-24 18:20:00+00:00,0,0.0
+ALT003,travamento,abertura,2027-06-24 18:22:00+00:00,24,0.4
+ALT003,travamento,manutencao,2027-06-24 18:23:00+00:00,24,0.4
+ALT003,travamento,encerramento,2027-06-24 18:24:00+00:00,0,0.0
+ALT004,sincronizacao,abertura,2027-06-24 18:26:00+00:00,12,0.2
+ALT004,sincronizacao,manutencao,2027-06-24 18:27:00+00:00,12,0.2
+ALT004,sincronizacao,encerramento,2027-06-24 18:28:00+00:00,0,0.0
